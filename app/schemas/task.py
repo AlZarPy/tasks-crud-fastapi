@@ -19,3 +19,4 @@ class TaskOut(BaseModel):
     status: TaskStatus
 
     model_config = {"from_attributes": True}
+ 
